@@ -1,0 +1,34 @@
+*{
+
+margin: 0;
+padding: 0;
+box-sizing: border-box;
+}
+
+.navegar{
+    height: 100px;
+    width: 100%;
+    background-color: rgb(157, 134, 240);
+   align-items: center;
+    justify-items: right;
+  
+
+}
+
+a{
+    color: white;
+
+}
+
+.centro{
+    align-items: center;
+    justify-content: center;
+    justify-items: center;
+    margin-top: 20px;
+}
+
+.card{
+    grid-template-columns: max-content;
+    
+    border-style: 1px;
+}
